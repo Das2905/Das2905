@@ -2,7 +2,8 @@
 *FAU Erlangen-Nürnberg, Institute for Factory Automation and Production Systems (FAPS)*
 
 A sensor-rich quadruped guides a sensor-light robot that follows it by vision alone, with no communication
-between the robots. The code stays with the project; this is a summary of my part.
+between the robots. Built and tested on real hardware: a physical **Unitree Go2 EDU** leading a physical
+**NVIDIA JetBot**. The code stays with the project; this is a summary of my part.
 
 **Leader: Unitree Go2 EDU**
 - Designed the sensor mount and the AprilTag marker in Fusion 360 and 3D-printed them; wired a Hesai XT16 LiDAR,
@@ -23,8 +24,8 @@ between the robots. The code stays with the project; this is a summary of my par
 **Integration and testing**
 - Networking between the robot, the Jetson and a workstation (WSL2, CycloneDDS, QoS across ROS 2 Foxy and
   Humble); remote access and visualisation (RViz2, Foxglove); Docker.
-- Tested both robots together indoors, from A to B around obstacles, and documented the limits: tag loss in
-  sharp turns, no obstacle avoidance on the follower, few test runs.
+- Tested the real Go2 and the real JetBot together indoors, from A to B around obstacles, and documented the
+  limits: tag loss in sharp turns, no obstacle avoidance on the follower, few test runs.
 
 **Stack:** ROS 2 · Nav2 · SLAM Toolbox · KISS-ICP · YOLOv8 · AprilTag · OpenCV · Jetson Orin NX / Nano · Fusion 360
 
