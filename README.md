@@ -1,5 +1,5 @@
-### Master's thesis: leader–follower navigation (2026)
-*FAU Erlangen-Nürnberg, Institute for Factory Automation and Production Systems (FAPS)*
+### One Smart Robot Guides a Simple One: LiDAR Quadruped Leads a Camera-Only Robot
+*Master's thesis (2026), FAU Erlangen-Nürnberg, Institute for Factory Automation and Production Systems (FAPS)*
 
 A sensor-rich quadruped guides a sensor-light robot that follows it by vision alone, with no communication
 between the robots. Built and tested on real hardware: a physical **Unitree Go2 EDU** leading a physical
