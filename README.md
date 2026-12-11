@@ -1,5 +1,5 @@
 ### One Smart Robot Guides a Simple One: LiDAR Quadruped Leads a Camera-Only Robot
-*Master's thesis (2026), FAU Erlangen-Nürnberg, Institute for Factory Automation and Production Systems (FAPS)*
+**Real hardware** · *Master's thesis (2026), FAU Erlangen-Nürnberg, Institute for Factory Automation and Production Systems (FAPS)*
 
 A sensor-rich quadruped guides a sensor-light robot that follows it by vision alone, with no communication
 between the robots. Built and tested on real hardware: a physical **Unitree Go2 EDU** leading a physical
@@ -29,5 +29,19 @@ between the robots. Built and tested on real hardware: a physical **Unitree Go2 
 
 **Stack:** ROS 2 · Nav2 · SLAM Toolbox · KISS-ICP · YOLOv8 · AprilTag · OpenCV · Jetson Orin NX / Nano · Fusion 360
 
-Continued in simulation: [go2-hospital-convoy](https://github.com/Das2905/go2-hospital-convoy): the same idea with
-a Go2 leading an autonomous hospital bed.
+---
+
+### Go2 Hospital Convoy: a Quadruped Leads an Autonomous Hospital Bed
+**Simulation only** · *my own follow-up project after the thesis* · [go2-hospital-convoy](https://github.com/Das2905/go2-hospital-convoy)
+
+The thesis idea taken into a hospital, in simulation: a Go2 walks through a hospital imaging department built from
+my CAD model, and an autonomous hospital bed follows its AprilTag. No real robots were used; every result in the
+repository is measured in Gazebo and labelled as such.
+
+- Adapted the Go2 navigation stack to 55 m hospital corridors (KISS-ICP and SLAM Toolbox settings, a map within a
+  few centimetres of the CAD).
+- Added a convoy pacer: the Go2 watches the bed in its own LiDAR and waits for it, so it never leaves a patient's bed
+  behind.
+- Logged and evaluated convoy runs with people and equipment in the corridors, against Gazebo's true poses.
+
+**Stack:** ROS 2 Jazzy · Gazebo Harmonic · Nav2 · SLAM Toolbox · KISS-ICP · YOLOv8 · AprilTag · RViz
